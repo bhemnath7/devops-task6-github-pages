@@ -1,4 +1,4 @@
-# DevOps Task 6: Static Website with GitHub Pages
+# DevOps : Static Website with GitHub Pages
 
 ## Objective
 
