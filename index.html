@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simple personal portfolio website deployed with GitHub Pages.">
+  <title>[YOUR NAME] | DevOps Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home">[YOUR NAME]<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#deployment">Deployment</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <p class="eyebrow">DEVOPS · CLOUD · AUTOMATION</p>
+      <h1>Building a little more<br>with every <span>deployment.</span></h1>
+      <p class="hero-copy">Hello, I’m <strong>[YOUR NAME]</strong>. This is a simple portfolio and a hands-on demonstration of hosting a static website with GitHub Pages.</p>
+      <a class="button" href="#about">Explore the project <span aria-hidden="true">↓</span></a>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ABOUT</p>
+        <h2>A small site with a<br>real-world workflow.</h2>
+      </div>
+      <div class="section-content">
+        <p class="lead">[ADD A SHORT INTRODUCTION ABOUT YOURSELF HERE.]</p>
+        <p>This page was created as part of a DevOps internship task to practice the basics of static web hosting. It keeps things intentionally lightweight: semantic HTML, a responsive stylesheet, and a GitHub repository for version control and deployment.</p>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="skills">
+      <div class="container skills-layout">
+        <div class="section-heading">
+          <p class="eyebrow">02 / SKILLS &amp; TOOLS</p>
+          <h2>The building<br>blocks.</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>HTML</h3>
+            <p>Semantic structure and accessible page content.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">02</span>
+            <h3>CSS</h3>
+            <p>Responsive layouts, thoughtful details, and interactions.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>Git &amp; GitHub</h3>
+            <p>Version control and a home for the project source.</p>
+          </article>
+          <article class="skill-card">
+            <span class="skill-number">04</span>
+            <h3>GitHub Pages</h3>
+            <p>Static hosting that publishes directly from a branch.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="deployment">
+      <div class="section-heading">
+        <p class="eyebrow">03 / DEPLOYMENT</p>
+        <h2>From files<br>to the web.</h2>
+      </div>
+      <div class="section-content">
+        <p class="lead">A straightforward path from a local folder to a live website.</p>
+        <ol class="deployment-list">
+          <li><span>01</span><div><h3>Create the page</h3><p>Build the content in <code>index.html</code> and style it with <code>style.css</code>.</p></div></li>
+          <li><span>02</span><div><h3>Track and publish</h3><p>Commit the files to the <code>main</code> branch of a GitHub repository.</p></div></li>
+          <li><span>03</span><div><h3>Enable Pages</h3><p>Choose GitHub Pages as the deployment source, using <code>main</code> and the root folder.</p></div></li>
+          <li><span>04</span><div><h3>Check the result</h3><p>Open the published URL and confirm the page and its stylesheet load correctly.</p></div></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#home">[YOUR NAME]<span>.</span></a>
+      <p>Made with HTML &amp; CSS · Hosted on GitHub Pages</p>
+      <a class="back-to-top" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
