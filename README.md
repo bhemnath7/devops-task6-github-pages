@@ -28,8 +28,8 @@ Create and deploy a responsive static website using plain HTML and CSS, then hos
 2. Added a responsive `style.css` file and linked it from the page using a relative path.
 3. Initialized a Git repository on the `main` branch and committed the site files.
 4. Created a public GitHub repository and pushed the `main` branch.
-5. Enabled GitHub Pages to deploy from `main` and the root (`/`) folder.
-6. Opened the published website and checked that its stylesheet loads.
+5. Enabled GitHub Pages to deploy from a branch: `main`, root folder (`/`).
+6. Opened the published website and confirmed the page and stylesheet both return HTTP 200.
 
 ## Links
 
